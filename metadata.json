@@ -1,0 +1,6 @@
+{
+  "name": "UNIVERS",
+  "description": "Gérer vos objectifs sur une période avec des rappels quotidiens et un tableau de bord intuitif de statistiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

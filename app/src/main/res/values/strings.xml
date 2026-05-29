@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">UNIVERS</string>
+    <string name="dashboard_title">Mon Univers</string>
+    <string name="stats_title">Statistiques</string>
+    <string name="notifications_title">Focus Rappels</string>
+    <string name="add_goal_title">Nouvel Objectif</string>
+    <string name="edit_goal_title">Modifier l\'Objectif</string>
+</resources>
