@@ -71,14 +71,15 @@ fun UniverDashboard(
     Scaffold(
         modifier = modifier.fillMaxSize(),
         floatingActionButton = {
-            ExtendedFloatingActionButton(
+            FloatingActionButton(
                 onClick = { showAddDialog = true },
-                icon = { Icon(Icons.Default.Add, "Ajouter un objectif") },
-                text = { Text("Nouvel Objectif") },
+                shape = CircleShape,
                 containerColor = MaterialTheme.colorScheme.primaryContainer,
                 contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
                 modifier = Modifier.testTag("add_goal_fab")
-            )
+            ) {
+                Icon(Icons.Default.Add, "Ajouter un objectif")
+            }
         }
     ) { innerPadding ->
         Column(
@@ -199,11 +200,7 @@ fun UniverDashboard(
 
             Spacer(modifier = Modifier.height(16.dp))
 
-            // Sponsored Advertisement Banner
-            SponsoredAdBanner(
-                viewModel = viewModel,
-                modifier = Modifier.padding(bottom = 12.dp)
-            )
+
 
             // Search text field
             OutlinedTextField(

@@ -169,13 +169,7 @@ fun UniverStats(
             }
         }
 
-        // Sponsored Ad Banner
-        item {
-            SponsoredAdBanner(
-                viewModel = viewModel,
-                modifier = Modifier.padding(bottom = 4.dp)
-            )
-        }
+
 
         // Timeline check-ins feed header
         item {
